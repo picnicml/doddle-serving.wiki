@@ -10,7 +10,7 @@
 }
 ```
 
-### Response Code 200
+### Response [For status code 200]
 ```
 {
 "targets" : [] 
