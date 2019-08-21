@@ -1,7 +1,7 @@
 ## Predict API
 
-Method : POST
-Path : /model/<model-name>/version/<version-identifier>/predict
+`Method : POST`
+`Path : /model/<model-name>/version/<version-identifier>/predict`
 
 ### Request Payload
 ```
