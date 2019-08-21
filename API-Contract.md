@@ -1,23 +1,24 @@
-# Predict API
+## Predict API
 
 Method : POST
 Path : /model/<model-name>/version/<version-identifier>/predict
 
-Request Payload
+### Request Payload
 ```
 {
   "features" : []
 }
 ```
 
-Response Code 200
+### Response Code 200
 ```
 {
 "targets" : [] 
 }
 ```
 
-Example - Taking the example from [here](https://github.com/picnicml/doddle-serving/issues/1#issuecomment-495671055), if you are looking to predict the `weight` of 2 people, then the request payload with their height, gender and age will look something like this.
+### Example 
+ Taking the example from [here](https://github.com/picnicml/doddle-serving/issues/1#issuecomment-495671055), if you are looking to predict the `weight` of 2 people, then the request payload with their height, gender and age will look something like this.
 
 ```
 {
